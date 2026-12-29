@@ -4,7 +4,9 @@
 
 **A screenshot app you control with your hands. Clap, and the picture is saved.**
 
-<img src="images/demo.gif" alt="Hand signs select an area, draw a frame and an arrow, type a word, and a clap saves the screenshot" width="860">
+<a href="https://youtu.be/PAzdKYvgZ7Y"><img src="images/demo.gif" alt="Hand signs select an area, draw a frame and an arrow, type a word, and a clap saves the screenshot" width="860"></a>
+
+**[Watch the full video on YouTube, with the sound of the clap](https://youtu.be/PAzdKYvgZ7Y)**
 
 </div>
 
