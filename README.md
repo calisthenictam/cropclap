@@ -4,9 +4,7 @@
 
 **A screenshot app you control with your hands. Clap, and the picture is saved.**
 
-<a href="https://youtu.be/PAzdKYvgZ7Y"><img src="images/demo.gif" alt="Hand signs select an area, draw a frame and an arrow, type a word, and a clap saves the screenshot" width="860"></a>
-
-**[Watch the full video on YouTube, with the sound of the clap](https://youtu.be/PAzdKYvgZ7Y)**
+<img src="images/demo.gif" alt="Hand signs select an area, draw a frame and an arrow, type a word, and a clap saves the screenshot" width="860">
 
 </div>
 
@@ -18,18 +16,18 @@ you clap. A sound sensor on an Arduino hears it and the screenshot is saved.
 
 ## Which gesture does what
 
-| | On camera | Sign | What it does |
-|:---:|:---:|---|---|
-| <img src="images/hand-thumb.svg" alt="" width="64"> | <img src="images/sign-thumb.jpg" alt="Thumbs up in front of the camera" width="190"> | **Thumbs up** | Start a screenshot |
-| <img src="images/hand-open.svg" alt="" width="64"> | <img src="images/sign-open.jpg" alt="Open hand" width="190"> | **Open hand** | Move the cursor |
-| <img src="images/hand-pinch.svg" alt="" width="64"> | <img src="images/sign-pinch.jpg" alt="Thumb and index finger pinch" width="190"> | **Pinch and pull** | Select the area, draw shapes and arrows, move text |
-| <img src="images/hand-select.svg" alt="" width="64"> | <img src="images/sign-select.jpg" alt="Index and middle finger apart" width="190"> | **Index + middle, apart** | Press the tool, colour or key under the cursor |
-| <img src="images/hand-index.svg" alt="" width="64"> | <img src="images/sign-index.jpg" alt="Index finger up" width="190"> | **Index finger** | Draw and write freely |
-| <img src="images/hand-erase.svg" alt="" width="64"> | <img src="images/sign-erase.jpg" alt="Index and middle finger together" width="190"> | **Index + middle, together** | Erase |
-| <img src="images/hand-ok.svg" alt="" width="64"> | <img src="images/sign-ok.jpg" alt="Thumb and index finger form a ring" width="190"> | **OK sign, held still** | Undo |
-| <img src="images/hand-three.svg" alt="" width="64"> | <img src="images/sign-three.jpg" alt="Three fingers up" width="190"> | **Three fingers** | Go one step back |
-| <img src="images/hand-clap.svg" alt="" width="64"> | <img src="images/sign-clap.jpg" alt="A clap" width="190"> | **Clap** | Save the screenshot |
-| <img src="images/hand-close.svg" alt="" width="64"> | <img src="images/sign-close.jpg" alt="Index and little finger up" width="190"> | **Index + little finger** | Close the app |
+| | Sign | How to make it | What it does |
+|:---:|---|---|---|
+| <img src="images/hand-thumb.svg" alt="Thumbs up" width="84"> | **Thumbs up** | Close the hand, thumb up | Start a screenshot |
+| <img src="images/hand-open.svg" alt="Open hand" width="84"> | **Open hand** | All five fingers up | Move the cursor |
+| <img src="images/hand-pinch.svg" alt="Pinch and pull" width="84"> | **Pinch and pull** | Touch thumb and index finger, then move | Select the area, draw shapes and arrows, move text |
+| <img src="images/hand-select.svg" alt="Index + middle, apart" width="84"> | **Index + middle, apart** | Two fingers up, like a V | Press the tool, colour or key under the cursor |
+| <img src="images/hand-index.svg" alt="Index finger" width="84"> | **Index finger** | Only the index finger up | Draw and write freely |
+| <img src="images/hand-erase.svg" alt="Index + middle, together" width="84"> | **Index + middle, together** | Two fingers up, side by side | Erase |
+| <img src="images/hand-ok.svg" alt="OK sign" width="84"> | **OK sign** | Thumb and index finger form a ring, hold still | Undo |
+| <img src="images/hand-three.svg" alt="Three fingers" width="84"> | **Three fingers** | Index, middle and ring finger up | Go one step back |
+| <img src="images/hand-clap.svg" alt="Clap" width="84"> | **Clap** | Clap once | Save the screenshot |
+| <img src="images/hand-close.svg" alt="Index + little finger" width="84"> | **Index + little finger** | Only these two up | Close the app |
 
 Mouse and keyboard work at any time too.
 
@@ -45,7 +43,7 @@ Then clap. Without a selected area, a clap takes the whole screen. The picture g
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph PC [Windows PC, Python]
         A[Webcam<br/>OpenCV] --> B[21 points per hand<br/>MediaPipe] --> C[Hand signs<br/>geometry and smoothing] --> D[State machine<br/>what is allowed now] --> E[Editor<br/>Qt] --> F[Screenshot<br/>PNG and clipboard]
         G[Clap filter<br/>short sound or noise?] --> D
