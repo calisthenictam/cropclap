@@ -1,0 +1,8 @@
+* text=auto
+*.cmd text eol=crlf
+*.task binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.hex text
