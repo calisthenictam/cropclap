@@ -12,9 +12,19 @@
 
 ## The idea
 
-I wanted to bring computer vision and a microcontroller together in one project that does something useful. In CropClap a
-webcam reads your hand signs, so you can crop, draw and write on your screen without touching anything. When you are done,
-you clap. A sound sensor on an Arduino hears it and the screenshot is saved.
+Taking a screenshot usually means a shortcut, a mouse, and then another tool to mark things on it. I wanted to see if I could
+do all of that with my hands in the air, by bringing computer vision and a microcontroller together in one project.
+
+**CropClap is the result.** You sit in front of a normal webcam and use hand signs instead of the mouse:
+
+1. **Start** with a thumbs up.
+2. **Select** the part of the screen you want with a pinch.
+3. **Edit** it. Draw, add frames and arrows, erase, undo, or type on a keyboard that floats on the screen.
+4. **Clap.** The screenshot is saved and copied, ready to paste.
+
+Two parts work together. The **computer** watches your hand: it finds 21 points on it in every camera picture and works out
+which sign you are making. The **Arduino** listens: a small sound sensor hears the clap and tells the computer to save. Three
+lights on the board show what is going on: red is ready, yellow is selecting or drawing, green is saved.
 
 ## Which gesture does what
 
